@@ -1,0 +1,12 @@
+val: valid/images
+test: test/images
+
+nc: 5
+names: ['habaneros_amarillo', 'habaneros_naranja', 'habaneros_negro', 'habaneros_rojo', 'habaneros_verdes']
+
+roboflow:
+  workspace: habanerosprinkles
+  project: habanero-model
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/habanerosprinkles/habanero-model/dataset/3
