@@ -5,7 +5,7 @@ names:
 - habaneros_rojo
 - habaneros_verdes
 nc: 5
-path: /home/eduardo/Documents/Sistemas Inteligentes/Unidad 2/Proyecto en equipo/Pruebas/proyecto_habaneros/data/habanero_data
+path: /Users/oswiwan/Documents/proyecto_habaneros/data/habanero_data
 test: test/images
 train: train/images
 val: valid/images
